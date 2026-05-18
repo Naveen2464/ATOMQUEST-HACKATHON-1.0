@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" role="img" aria-labelledby="title desc">
+  <title id="title">GoalPilot Architecture</title>
+  <desc id="desc">Browser-first architecture for goal setting, approval, check-ins, reporting, governance and Microsoft integration readiness.</desc>
+  <defs>
+    <style>
+      .bg { fill: #f7f9fa; }
+      .box { fill: #ffffff; stroke: #cfd8e3; stroke-width: 2; rx: 10; }
+      .box-dark { fill: #172026; }
+      .text { font: 600 22px Inter, Arial, sans-serif; fill: #1f2933; }
+      .small { font: 500 16px Inter, Arial, sans-serif; fill: #667085; }
+      .white { fill: #ffffff; }
+      .teal { fill: #0f8b8d; }
+      .violet { fill: #6554c0; }
+      .coral { fill: #d75f45; }
+      .amber { fill: #b7791f; }
+      .line { stroke: #8b98a8; stroke-width: 3; fill: none; marker-end: url(#arrow); }
+      .dash { stroke-dasharray: 8 8; }
+    </style>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#8b98a8" />
+    </marker>
+  </defs>
+  <rect class="bg" width="1200" height="720" />
+
+  <rect x="48" y="44" width="1104" height="82" class="box-dark" rx="12" />
+  <text x="82" y="95" class="text white">GoalPilot: In-House Goal Setting & Tracking Portal</text>
+  <text x="790" y="95" class="small white">Low-cost static MVP, API-ready boundaries</text>
+
+  <rect x="64" y="174" width="248" height="122" class="box" />
+  <circle cx="96" cy="216" r="14" class="teal" />
+  <text x="124" y="222" class="text">Employee UI</text>
+  <text x="88" y="254" class="small">Goal sheet, actuals, status</text>
+  <text x="88" y="278" class="small">Shared KPI weightage edits</text>
+
+  <rect x="64" y="344" width="248" height="122" class="box" />
+  <circle cx="96" cy="386" r="14" class="violet" />
+  <text x="124" y="392" class="text">Manager UI</text>
+  <text x="88" y="424" class="small">Approval, inline edits</text>
+  <text x="88" y="448" class="small">Quarterly check-in comments</text>
+
+  <rect x="64" y="514" width="248" height="122" class="box" />
+  <circle cx="96" cy="556" r="14" class="amber" />
+  <text x="124" y="562" class="text">Admin / HR UI</text>
+  <text x="88" y="594" class="small">Cycle, unlock, reports</text>
+  <text x="88" y="618" class="small">Audit, escalation, analytics</text>
+
+  <rect x="392" y="206" width="286" height="172" class="box" />
+  <text x="424" y="250" class="text">Workflow Engine</text>
+  <text x="424" y="286" class="small">Validation: 100% total, min 10%</text>
+  <text x="424" y="314" class="small">Approval lock and admin exception</text>
+  <text x="424" y="342" class="small">Shared KPI sync and audit events</text>
+
+  <rect x="392" y="438" width="286" height="142" class="box" />
+  <text x="424" y="482" class="text">Tracking Engine</text>
+  <text x="424" y="518" class="small">Quarter actuals and statuses</text>
+  <text x="424" y="546" class="small">Min, max, timeline, zero formulas</text>
+
+  <rect x="760" y="174" width="346" height="122" class="box" />
+  <circle cx="794" cy="216" r="14" class="teal" />
+  <text x="824" y="222" class="text">Browser Storage MVP</text>
+  <text x="790" y="254" class="small">LocalStorage state, CSV export</text>
+  <text x="790" y="278" class="small">Can swap to PostgreSQL / API layer</text>
+
+  <rect x="760" y="344" width="346" height="122" class="box" />
+  <circle cx="794" cy="386" r="14" class="coral" />
+  <text x="824" y="392" class="text">Reports & Governance</text>
+  <text x="790" y="424" class="small">Completion dashboard, audit trail</text>
+  <text x="790" y="448" class="small">Escalation queue, analytics heatmaps</text>
+
+  <rect x="760" y="514" width="346" height="122" class="box" />
+  <circle cx="794" cy="556" r="14" class="violet" />
+  <text x="824" y="562" class="text">Enterprise Integrations</text>
+  <text x="790" y="594" class="small">Microsoft Entra ID role mapping</text>
+  <text x="790" y="618" class="small">Email / Teams notification adapter</text>
+
+  <path d="M 312 235 C 350 235 352 250 392 250" class="line" />
+  <path d="M 312 405 C 350 405 352 320 392 320" class="line" />
+  <path d="M 312 575 C 350 575 352 500 392 500" class="line" />
+  <path d="M 678 285 C 714 285 724 235 760 235" class="line" />
+  <path d="M 678 510 C 714 510 724 405 760 405" class="line" />
+  <path d="M 933 296 L 933 344" class="line dash" />
+  <path d="M 933 466 L 933 514" class="line dash" />
+
+  <rect x="392" y="632" width="714" height="46" class="box" />
+  <text x="424" y="662" class="small">Hosting path: static web app first; optional serverless API + managed database when moving from hackathon demo to production.</text>
+</svg>
